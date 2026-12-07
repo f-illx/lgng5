@@ -1,4 +1,4 @@
-local id = "rbxassetid://81276325326779"
+local id = "rbxassetid://15824498627"
 
 for _, v in ipairs(workspace:GetDescendants()) do
     if v:IsA("SpawnLocation") then
@@ -17748,7 +17748,7 @@ do
 							CustomLine = "Chain 2",
 							CustomCrosshairSize = 32,
 							CustomCrosshairColor = Color3.new(1, 1, 1),
-							CustomBlackhole = "rbxassetid://12987165222",
+							CustomBlackhole = "rbxassetid://82090470862977",
 							CustomBHColor = Color3.new(1, 1, 1),
 							CursorIconSize = 20,
 							CursorIconColor = Color3.new(1, 1, 1),
