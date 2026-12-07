@@ -210,6 +210,7 @@ local Options = {}
 local Tooltips = {}
 
 local BaseURL = "https://raw.githubusercontent.com/deividcomsono/Obsidian/fb0b7b22604664ab94bea7c67e2a14ab1a47ec27/"
+
 local CustomImageManager = {}
 local CustomImageManagerAssets = {
     TransparencyTexture = {
