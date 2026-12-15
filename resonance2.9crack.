@@ -17655,7 +17655,7 @@ do
 							CustomCrosshair = false,
 							CameraNoclip = false,
 							ForcefieldChar = false,
-							CustomBlackHole = true,
+							CustomBlackHole = false,
 							CustomBlackholeSound = false,
 							BlackholeStaying = false,
 							GOI = false,
